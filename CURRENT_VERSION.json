@@ -1,0 +1,13 @@
+{
+  "project": "Elevation Area Extractor",
+  "current_version": "1.0.0",
+  "current_branch": "build-elevation-exe",
+  "current_commit": "61f86bb0bbb7114ca189f2639167dc5c0aac053c",
+  "release_documentation": "https://github.com/davidkordmir-source/a/blob/61f86bb0bbb7114ca189f2639167dc5c0aac053c/README.md",
+  "github_release_tag": null,
+  "git_tag": null,
+  "release_status": "source_version_only",
+  "version_evidence": "شماره نسخه در فرادادهٔ نصاب ثبت شده؛ انتشار یا بستهٔ آمادهٔ دانلود تأیید نشده است.",
+  "metadata_updated_utc": "2026-12-29",
+  "maintenance": "Verify branch, tags and released versions before updating this file; update README together. Do not equate packaging branches with source development branches."
+}
